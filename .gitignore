@@ -1,0 +1,22 @@
+@"
+# Java
+*.class
+/out/
+/bin/
+/target/
+
+# IDE/OS
+.idea/
+/.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+*.lnk
+
+# Vendor runtimes/binaries - never commit these
+Oracle_JDK-24/
+jdk*/
+jre*/
+"@ | Set-Content .gitignore
